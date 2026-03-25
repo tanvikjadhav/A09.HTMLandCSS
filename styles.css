@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 40px;
+}
+
+#mainTitle {
+    color: darkblue;
+    text-align: center;
+}
+
+.description {
+    font-size: 18px;
+    color: #333333;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    border: 3px solid black;
+    margin-top: 10px;
+}
